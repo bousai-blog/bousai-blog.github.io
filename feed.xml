@@ -7,6 +7,14 @@
     <language>ja</language>
     <atom:link href="https://bousai-blog.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>停電したら冷蔵庫は何時間もつ？ ── 開けない工夫と食材の守り方</title>
+      <link>https://bousai-blog.github.io/posts/2026-12-02-fridge-outage-hours/</link>
+      <guid isPermaLink="true">https://bousai-blog.github.io/posts/2026-12-02-fridge-outage-hours/</guid>
+      <description>扉を開けない場合の保冷時間の目安</description>
+      <category>非常食・備蓄</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>カセットボンベは何本備蓄すればいい？ ── 使用時間の目安と保管の注意</title>
       <link>https://bousai-blog.github.io/posts/2026-11-25-cassette-gas-howmany/</link>
       <guid isPermaLink="true">https://bousai-blog.github.io/posts/2026-11-25-cassette-gas-howmany/</guid>
@@ -157,14 +165,6 @@
       <description>防災の日（9/1）に合わせて家族会議をする意義</description>
       <category>防災グッズ</category>
       <pubDate>Wed, 15 Jul 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>台風シーズン前にやっておく10のこと ── わが家の台風対策リスト</title>
-      <link>https://bousai-blog.github.io/posts/2026-07-08-typhoon-season-prep/</link>
-      <guid isPermaLink="true">https://bousai-blog.github.io/posts/2026-07-08-typhoon-season-prep/</guid>
-      <description>台風前日・当日・直後にやること（チェックリスト形式）</description>
-      <category>防災グッズ</category>
-      <pubDate>Wed, 08 Jul 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
