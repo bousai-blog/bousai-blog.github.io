@@ -1,5 +1,32 @@
 [
   {
+    "slug": "2026-12-09-led-lantern-comparison",
+    "title": "停電の明かりは何を用意する？ ── ランタン・ヘッドライト・懐中電灯の使い分け",
+    "date": "2026-12-09",
+    "summary": "懐中電灯 vs ランタン vs ヘッドライト：シーン別の使い分け",
+    "cover": "images/led-lantern-comparison-cover.png",
+    "category": "電源・エネルギー",
+    "products": [
+      {
+        "title": "Gentos SOL-036C LEDランタン（充電式・1000ルーメン）",
+        "description": "防災ランタンの定番。USB充電でポータブル電源から給電できる",
+        "url": "",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-lightshop/cabinet/gentos/ex-036d.jpg?_ex=300x300",
+        "image_source": "rakuten",
+        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00qbcto.8syc003b.g00qbcto.8syc14cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-lightshop%2F10014886%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-lightshop%2Fi%2F10014886%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
+      },
+      {
+        "title": "Black Diamond スポット ヘッドランプ（300ルーメン）",
+        "description": "両手が使える防水ヘッドライト。避難・作業時に必須",
+        "url": "",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/canpanera/cabinet/item272/item_b17001_0.jpg?_ex=300x300",
+        "image_source": "rakuten",
+        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00r4jvo.8syc0ff4.g00r4jvo.8syc1b48/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcanpanera%2Fb17001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcanpanera%2Fi%2F10025972%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
+      }
+    ],
+    "recommend": true
+  },
+  {
     "slug": "2026-12-02-fridge-outage-hours",
     "title": "停電したら冷蔵庫は何時間もつ？ ── 開けない工夫と食材の守り方",
     "date": "2026-12-02",
@@ -11,9 +38,9 @@
         "title": "ロゴス 保冷剤 氷点下パック",
         "description": "通常の保冷剤より低温を長く保つ。冷凍庫に入れておくだけ",
         "url": "",
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/orj/35/0-2980000272929.jpg?_ex=300x300",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/logosshop/cabinet/spr/4/492823152846.jpg?_ex=300x300",
         "image_source": "rakuten",
-        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00qn68o.8syc045e.g00qn68o.8syc17d7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F2980000272929%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2Fi%2F10983178%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
+        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00uv40o.8syc02f7.g00uv40o.8syc1f21/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flogosshop%2Flgs94499%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flogosshop%2Fi%2F10000621%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
       }
     ],
     "recommend": true
@@ -223,7 +250,7 @@
         "title": "尾西食品 アルファ米 山菜おこわ（100g×5袋）",
         "description": "記事の2位。もち米ベースで食べごたえがあり大人向けの味わい。防災以外でも消費しやすい",
         "url": "",
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ymx-shop/cabinet/04764783/04766589/20150019_tmb-2.jpg?_ex=300x300",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ymx-shop/cabinet/04764783/04766589/20150019_tmb-2_s.jpg?_ex=300x300",
         "image_source": "rakuten",
         "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00rt8lo.8syc02be.g00rt8lo.8syc17d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fymx-shop%2F20150019%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fymx-shop%2Fi%2F10000070%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
       },
@@ -239,9 +266,9 @@
         "title": "はごろもフーズ シーチキン Lフレーク（缶詰）",
         "description": "記事の4位。アルファ米と組み合わせてタンパク質を補う。缶切り不要のプルトップ式",
         "url": "",
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-convini/cabinet/kanzume/4902560012416-hp008.jpg?_ex=300x300",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/203/511203.jpg?_ex=300x300",
         "image_source": "rakuten",
-        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00q7lco.8syc0ee1.g00q7lco.8syc1cd8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-convini%2F10034958%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-convini%2Fi%2F10034958%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
+        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.8syc02ae.g00r136o.8syc1d1e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F511203%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11059576%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
       },
       {
         "title": "サンヨー堂 みかん フルーツ缶詰（5年保存）",
@@ -255,9 +282,9 @@
         "title": "尾西食品 アルファ米（全16種・食べ比べセット）",
         "description": "まずは家族の好みを探したい方に。全16種類を一度に食べ比べできるセット",
         "url": "",
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamatetsu/cabinet/n_cart/onishi-shiromeshi50.jpg?_ex=300x300",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ymx-shop/cabinet/04764783/04766589/11000007_tmb_s.jpg?_ex=300x300",
         "image_source": "rakuten",
-        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00qrh3o.8syc04ac.g00qrh3o.8syc1b79/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamatetsu%2Fonishi-shiromeshi50%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamatetsu%2Fi%2F10000377%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
+        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00rt8lo.8syc02be.g00rt8lo.8syc17d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fymx-shop%2F11000007%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fymx-shop%2Fi%2F10000012%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
       }
     ],
     "recommend": true
@@ -284,18 +311,18 @@
         "description": "味付きの定番。白飯だけの備蓄に飽きが来たときの切り札。食塩相当量2.5g",
         "asin": "B008SB4FVS",
         "url": "https://www.amazon.co.jp/dp/B008SB4FVS?tag=msalpha0123-22",
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vellysupply/cabinet/312/ra301252_01.jpg?_ex=300x300",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/purpleshadow/cabinet/11113406/12413890/4970088140287-5.jpg?_ex=300x300",
         "image_source": "rakuten",
-        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00u6hgo.8syc0f47.g00u6hgo.8syc19b1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvellysupply%2Fra301252%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvellysupply%2Fi%2F10088535%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
+        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00uj2ko.8syc04a5.g00uj2ko.8syc19fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpurpleshadow%2F4970088140287-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpurpleshadow%2Fi%2F10000431%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
       },
       {
         "title": "尾西食品 アルファ米 えびピラフ 100g×5袋",
         "description": "3種で最もたんぱく質が多い（8.4g）。食塩相当量2.8gと最も高い点は留意",
         "asin": "B00K1Y0HVM",
         "url": "https://www.amazon.co.jp/dp/B00K1Y0HVM?tag=msalpha0123-22",
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amuro-express/cabinet/10836503/12558704_0.jpg?_ex=300x300",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/purpleshadow/cabinet/11113406/12413890/4970088140263-5.jpg?_ex=300x300",
         "image_source": "rakuten",
-        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00tkpzo.8syc0e33.g00tkpzo.8syc1036/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famuro-express%2F7fh6pc667dekfeqzyey3navieq%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famuro-express%2Fi%2F10015259%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
+        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00uj2ko.8syc04a5.g00uj2ko.8syc19fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpurpleshadow%2F4970088140263-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpurpleshadow%2Fi%2F10000427%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
       }
     ],
     "recommend": true
@@ -379,9 +406,9 @@
         "title": "日本製 アルミ保温ブランケット（まとめ買い5枚セット）",
         "description": "体温を逃がさない緊急用ブランケット。薄くてコンパクトで防災リュックに常備できる",
         "url": "",
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/masshon/cabinet/02925478/saigai/kinbu1-2.jpg?_ex=300x300",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikaiteki-shop/cabinet/10012164-1.jpg?_ex=300x300",
         "image_source": "rakuten",
-        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00pzf3o.8syc06ba.g00pzf3o.8syc1124/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasshon%2Fki-bnkt2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmasshon%2Fi%2F10001737%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
+        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00rbcoo.8syc02c5.g00rbcoo.8syc1047/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikaiteki-shop%2F10012164%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikaiteki-shop%2Fi%2F10014261%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
       }
     ],
     "recommend": true
@@ -398,9 +425,9 @@
         "title": "アイリスオーヤマ メタルラック（耐荷重150kg）",
         "description": "備蓄棚の定番。高さ・段数を調節でき、倒壊防止パーツも充実",
         "url": "",
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/11685175/imgrc0110290537.jpg?_ex=300x300",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/inskagu/cabinet/inskagu1014/imgrc0093129805.jpg?_ex=300x300",
         "image_source": "rakuten",
-        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.8syc0bb0.g00t3zto.8syc11a5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F531055%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10094938%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
+        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00sucso.8syc0c35.g00sucso.8syc1d68/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finskagu%2F539855%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Finskagu%2Fi%2F10003457%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
       }
     ],
     "recommend": true
@@ -567,9 +594,9 @@
         "title": "カセットコンロ（屋内用・安全機能付き）",
         "description": "停電・ガス停止時の調理に。圧力感知安全装置付きの屋内用カセットコンロ。",
         "url": "",
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f111007-saitama/cabinet/frp_goods/frp003/101521879.jpg?_ex=300x300",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/insair/cabinet/tasya117/7250572rankingicon.jpg?_ex=300x300",
         "image_source": "rakuten",
-        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00tzcvo.8syc0800.g00tzcvo.8syc1885/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff111007-saitama%2F11100-0630%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff111007-saitama%2Fi%2F10000564%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
+        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00sr5ao.8syc06a1.g00sr5ao.8syc1b5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finsair%2F7250572%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Finsair%2Fi%2F10051433%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
       },
       {
         "title": "カセットガスボンベ（まとめ買い）",
@@ -632,9 +659,9 @@
         "title": "ポータブル電源（家庭用・停電対策）",
         "description": "太陽光パネルがない家の停電対策に。スマホ・ラジオ・小型家電を動かせる家庭用ポータブル電源。",
         "url": "",
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jackery-japan/cabinet/14302962/14303132/imgrc0121964847.jpg?_ex=300x300",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f141003-yokohama/cabinet/frp_goods/frp002/11521031.jpg?_ex=300x300",
         "image_source": "rakuten",
-        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00tgroo.8syc095a.g00tgroo.8syc1548/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjackery-japan%2Fn-p1000-s100-jk2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjackery-japan%2Fi%2F10000033%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
+        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00uha9o.8syc0b1e.g00uha9o.8syc1139/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff141003-yokohama%2Fajz0004%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff141003-yokohama%2Fi%2F10000482%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
       }
     ],
     "recommend": true
@@ -748,9 +775,9 @@
         "title": "長期保存水（5〜7年保存・まとめ買い）",
         "description": "賞味期限が長く管理がラクな長期保存水。ローリングストックの手間を省きたい方に。",
         "url": "",
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/akol/cabinet/06635893/07531328/imgrc0112807065.jpg?_ex=300x300",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f392022-muroto/cabinet/04865216/05860602/imgrc0134551235.jpg?_ex=300x300",
         "image_source": "rakuten",
-        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00q6uro.8syc0c48.g00q6uro.8syc1a02/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakol%2F1011801%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fakol%2Fi%2F10000484%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
+        "rakuten_url": "https://hb.afl.rakuten.co.jp/hgc/g00s9pbo.8syc0735.g00s9pbo.8syc1c75/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff392022-muroto%2F10001212%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff392022-muroto%2Fi%2F10001212%2F&rafcid=wsc_i_is_ce149fd6-e81d-42dd-b77b-a62145bd6286"
       }
     ],
     "recommend": true

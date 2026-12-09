@@ -7,6 +7,14 @@
     <language>ja</language>
     <atom:link href="https://bousai-blog.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>停電の明かりは何を用意する？ ── ランタン・ヘッドライト・懐中電灯の使い分け</title>
+      <link>https://bousai-blog.github.io/posts/2026-12-09-led-lantern-comparison/</link>
+      <guid isPermaLink="true">https://bousai-blog.github.io/posts/2026-12-09-led-lantern-comparison/</guid>
+      <description>懐中電灯 vs ランタン vs ヘッドライト：シーン別の使い分け</description>
+      <category>電源・エネルギー</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>停電したら冷蔵庫は何時間もつ？ ── 開けない工夫と食材の守り方</title>
       <link>https://bousai-blog.github.io/posts/2026-12-02-fridge-outage-hours/</link>
       <guid isPermaLink="true">https://bousai-blog.github.io/posts/2026-12-02-fridge-outage-hours/</guid>
@@ -157,14 +165,6 @@
       <description>ソーラーパネルがあると「自給自足」の感覚が得られる安心感</description>
       <category>電源・エネルギー</category>
       <pubDate>Wed, 22 Jul 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>家族と一緒に作る「防災計画」── 話し合いのポイントと無料ツール</title>
-      <link>https://bousai-blog.github.io/posts/2026-07-15-family-disaster-plan/</link>
-      <guid isPermaLink="true">https://bousai-blog.github.io/posts/2026-07-15-family-disaster-plan/</guid>
-      <description>防災の日（9/1）に合わせて家族会議をする意義</description>
-      <category>防災グッズ</category>
-      <pubDate>Wed, 15 Jul 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
