@@ -7,6 +7,14 @@
     <language>ja</language>
     <atom:link href="https://bousai-blog.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>防災用モバイルバッテリーは何mAh必要？ ── スマホ何回充電できるか計算した</title>
+      <link>https://bousai-blog.github.io/posts/2026-12-16-mobile-battery-large/</link>
+      <guid isPermaLink="true">https://bousai-blog.github.io/posts/2026-12-16-mobile-battery-large/</guid>
+      <description>モバイルバッテリーとポータブル電源の違い（どちらを選ぶか）</description>
+      <category>電源・エネルギー</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>停電の明かりは何を用意する？ ── ランタン・ヘッドライト・懐中電灯の使い分け</title>
       <link>https://bousai-blog.github.io/posts/2026-12-09-led-lantern-comparison/</link>
       <guid isPermaLink="true">https://bousai-blog.github.io/posts/2026-12-09-led-lantern-comparison/</guid>
@@ -157,14 +165,6 @@
       <description>備蓄のよくある失敗「どこに何があるかわからない」を防ぐ</description>
       <category>非常食・備蓄</category>
       <pubDate>Wed, 29 Jul 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>折りたたみソーラーパネルを買ってみた ── ポータブル電源と組み合わせた感想</title>
-      <link>https://bousai-blog.github.io/posts/2026-07-22-solar-panel-folding/</link>
-      <guid isPermaLink="true">https://bousai-blog.github.io/posts/2026-07-22-solar-panel-folding/</guid>
-      <description>ソーラーパネルがあると「自給自足」の感覚が得られる安心感</description>
-      <category>電源・エネルギー</category>
-      <pubDate>Wed, 22 Jul 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
