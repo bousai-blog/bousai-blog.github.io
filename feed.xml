@@ -7,6 +7,14 @@
     <language>ja</language>
     <atom:link href="https://bousai-blog.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>簡易トイレは何回分あれば足りる？ ── 家族人数別の必要数と処理の実際</title>
+      <link>https://bousai-blog.github.io/posts/2026-12-30-toilet-portable-review/</link>
+      <guid isPermaLink="true">https://bousai-blog.github.io/posts/2026-12-30-toilet-portable-review/</guid>
+      <description>「持っているだけ」では意味がない → 一度使ってみることの重要性</description>
+      <category>衛生・医療</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>年末に見直したい防災の備え ── 1年でずれるものを一気に直す</title>
       <link>https://bousai-blog.github.io/posts/2026-12-23-year-end-bousai-check/</link>
       <guid isPermaLink="true">https://bousai-blog.github.io/posts/2026-12-23-year-end-bousai-check/</guid>
@@ -157,14 +165,6 @@
       <description>備蓄水だけでは長期断水に対応できない現実</description>
       <category>非常食・備蓄</category>
       <pubDate>Wed, 12 Aug 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>冬の停電に備える暖房グッズ ── カセットガスヒーターと電池式ホッカイロの実力</title>
-      <link>https://bousai-blog.github.io/posts/2026-08-05-winter-power-outage/</link>
-      <guid isPermaLink="true">https://bousai-blog.github.io/posts/2026-08-05-winter-power-outage/</guid>
-      <description>冬の停電は熱中症より「低体温症」が怖い</description>
-      <category>防災グッズ</category>
-      <pubDate>Wed, 05 Aug 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
